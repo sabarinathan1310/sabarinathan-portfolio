@@ -14,11 +14,12 @@ const GithubIcon = ({ size = 15, className = "" }) => (
 // Map project IDs to visual illustrations (WebP with PNG fallback)
 const projectImages = {
   1: { webp: "/projects/missing_person_ai.webp", png: "/projects/missing_person_ai.png" },
-  2: { webp: "/projects/garage_crm.webp", png: "/projects/garage_crm.png" },
   3: { webp: "/projects/pong_game.webp", png: "/projects/pong_game.png" },
   4: { webp: "/projects/breakout_game.webp", png: "/projects/breakout_game.png" },
   5: { webp: "/projects/spice_slice.webp", png: "/projects/spice_slice.png" },
-  6: { webp: "/projects/cm_to_inch.webp", png: "/projects/cm_to_inch.png" }
+  6: { webp: "/projects/cm_to_inch.webp", png: "/projects/cm_to_inch.png" },
+  7: { webp: "/projects/hs_catering.webp", png: "/projects/hs_catering.png" },
+  8: { webp: "/projects/snake_game.webp", png: "/projects/snake_game.png" }
 };
 
 // Map card index to gold/bronze gradient accent line classes

@@ -41,8 +41,6 @@ export const portfolioData = {
         { name: "Git", level: "Advanced" },
         { name: "GitHub", level: "Advanced" },
         { name: "VS Code", level: "Advanced" },
-        { name: "Salesforce CRM", level: "Basic" },
-        { name: "Salesforce Apex", level: "Basic" },
         { name: "MS Excel", level: "Intermediate" }
       ]
     }
@@ -89,6 +87,20 @@ export const portfolioData = {
       demo: "https://cm-to-inch-covertor.netlify.app/"
     },
     {
+      id: 7,
+      title: "HS Caterings",
+      category: "Software Development",
+      tech: ["WordPress", "Astra", "Elementor", "Responsive Design", "Netlify"],
+      description: "An event planning and celebration management web application showcasing curated event experiences, services, testimonials, and direct booking pathways.",
+      details: [
+        "Designed curated event showcases covering birthday parties, weddings, corporate events, and private celebrations.",
+        "Built a six-service offering section, client testimonials, and an interactive Lightbox photo gallery using WordPress and Elementor.",
+        "Integrated direct WhatsApp, phone, and email inquiry pathways with responsive navigation, deployed on Netlify."
+      ],
+      github: "https://github.com/sabarinathan1310/hs-catering",
+      demo: "https://hs-catering.netlify.app/"
+    },
+    {
       id: 3,
       title: "Pong Game",
       category: "Games",
@@ -115,16 +127,18 @@ export const portfolioData = {
       github: "https://github.com/sabarinathan1310/break-out-game"
     },
     {
-      id: 2,
-      title: "Garage Management System",
-      category: "Software Development",
-      tech: ["Salesforce CRM", "Apex", "Lightning Web Components", "Salesforce Flows"],
-      description: "Built an automated service coordination and customer billing system on the Salesforce CRM platform.",
+      id: 8,
+      title: "Snake Game",
+      category: "Games",
+      tech: ["JavaScript", "HTML5 Canvas", "CSS3", "Netlify"],
+      description: "A classic arcade Snake Game built with vanilla JavaScript and HTML5 Canvas featuring grid-based movement, live score tracking, and pause controls.",
       details: [
-        "Built garage management system with custom Apex triggers and Lightning UI for order tracking.",
-        "Automated customer service reminders and billing using Salesforce flows, reducing manual entries."
+        "Built a 500x500 HTML5 Canvas game board with arrow-key steering and dynamic food spawning.",
+        "Implemented real-time score tracking, Spacebar pause/resume toggling, and boundary collision Game Over detection.",
+        "Engineered with lightweight vanilla HTML5, CSS3, and JavaScript with zero external dependencies, deployed on Netlify."
       ],
-      github: "https://github.com/sabarinathan1310/garage-management-system"
+      github: "https://github.com/sabarinathan1310/Snake-Game",
+      demo: "https://simple-snake-games.netlify.app/"
     }
   ],
   education: [
