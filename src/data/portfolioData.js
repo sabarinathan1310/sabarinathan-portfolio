@@ -4,13 +4,13 @@ export const portfolioData = {
     title: "Computer Science Engineering Student",
     email: "k.sabari.developer@gmail.com",
     phone: "+91 91594 29105",
-    location: "Ariyalur, Tamilnadu",
+    location: "Ariyalur, Tamilnadu (Open to Relocate)",
     github: "https://github.com/sabarinathan1310",
     linkedin: "https://www.linkedin.com/in/sabariengineer",
-    summary: "I am a passionate Computer Science Engineering student with a deep interest in building intelligent software solutions. My journey started with mastering core coding concepts in Java and Python, which expanded into developing AI chatbot models and full-stack web architectures. I thrive on translating complex logic into clean, robust code and love building systems that deliver impactful experiences.",
+    summary: "Computer Science and Engineering graduate with hands-on experience in Python development and web technologies. Skilled in HTML, CSS, JavaScript, Python, and SQL, with practical experience building software projects, including an AI-based facial recognition application. Familiar with Git, GitHub, and WordPress. Seeking an entry-level IT opportunity to apply technical skills, contribute to real-world projects, and grow as a software developer.",
     careerObjective: "Seeking a challenging software engineering role or internship where I can apply my skills in front-end development, Python engineering, and AI chatbot creation to build modern, reliable, and scalable products.",
     hobbies: ["Practicing programming", "Browsing tech contents"],
-    languages: ["Tamil (Native)", "English (Professional)"]
+    languages: ["Tamil", "English"]
   },
   skills: [
     {

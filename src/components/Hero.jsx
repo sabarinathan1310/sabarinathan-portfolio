@@ -9,7 +9,7 @@ export default function Hero() {
 
   // Typewriter effect state
   const words = [
-    "AI Agents & Chatbots",
+    "Full-Stack Websites",
     "Software Solutions",
     "Front-End Web Apps",
     "Python Solutions"
@@ -158,7 +158,7 @@ export default function Hero() {
             variants={itemVariants}
             className="text-base sm:text-lg lg:text-xl font-semibold text-[#D4AF37] mb-4 font-poppins flex flex-wrap items-center justify-center lg:justify-start gap-2"
           >
-            <span>Aspiring Software Engineer</span>
+            <span>Aspiring Web Developer</span>
             <CurvedStar size={20} color="#FFD700" className="opacity-80" />
             <span>Python Enthusiast</span>
           </motion.h2>

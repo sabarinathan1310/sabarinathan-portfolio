@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink, Layers } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
@@ -34,6 +34,17 @@ export default function Projects() {
   const [activeFilter, setActiveFilter] = useState("All");
   const [toastMsg, setToastMsg] = useState(null);
   const projects = portfolioData.projects;
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      const el = document.getElementById('projects');
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth' });
+      }
+    }, 100);
+
+    return () => clearTimeout(timer);
+  }, []);
 
   const categories = ["All", "AI & ML", "Software Development", "Games"];
 
