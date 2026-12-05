@@ -71,7 +71,7 @@ export default function Projects() {
           </h2>
           <div className="w-16 h-1 bg-[#D4AF37] mx-auto rounded-full"></div>
           <p className="text-[#B8B8B8] mt-4 text-xs sm:text-sm max-w-lg mx-auto">
-            A selection of software development, artificial intelligence, and data engineering projects from my academic career.
+            A selection of software development, artificial intelligence, and games projects from my academic career.
           </p>
         </div>
 
